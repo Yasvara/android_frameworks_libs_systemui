@@ -176,7 +176,10 @@ constructor(
                     InsetDrawable(icon, inset, inset, inset, inset),
                 )
         }
-        if (options.wrapNonAdaptiveIcon) tempIcon = wrapToAdaptiveIcon(tempIcon, options)
+        // Yasvara: an icon pack's icon keeps the pack's own shape.
+        if (options.wrapNonAdaptiveIcon && tempIcon !is PreShapedIcon) {
+            tempIcon = wrapToAdaptiveIcon(tempIcon, options)
+        }
 
         val drawFullBleed = options.drawFullBleed ?: drawFullBleedIcons
         val bitmap = drawableToBitmap(tempIcon, drawFullBleed, options)
