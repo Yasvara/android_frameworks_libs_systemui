@@ -1,0 +1,26 @@
+//
+// SPDX-FileCopyrightText: The Yasvara Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+// The Yasvara colour engine: one library for SystemUI, which applies a colour
+// spec, and Laras, which previews it, so both resolve the same spec to the same colours. It
+// builds on SystemUI's `monet` (the stock scheme and overlay names) and never forks the math.
+java_library {
+    name: "YasvaraMonet",
+    // `monet` uses platform classes (ThemeStyle, Color), so this has to as well.
+    platform_apis: true,
+    srcs: ["src/**/*.java"],
+    // The preset palettes, read with Class.getResourceAsStream.
+    java_resource_dirs: ["res"],
+    static_libs: ["monet"],
+    visibility: [
+        "//frameworks/base/packages/SystemUI",
+        "//packages/apps/Laras",
+        "//vendor:__subpackages__",
+    ],
+}

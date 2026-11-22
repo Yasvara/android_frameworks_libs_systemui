@@ -1,0 +1,293 @@
+{
+ "v": 1,
+ "presets": [
+  {
+   "id": "laut",
+   "name": "Laut",
+   "en": "Sea",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FF1E6FA8"
+    },
+    "style": "TONAL_SPOT",
+    "preset": "laut"
+   }
+  },
+  {
+   "id": "hutan",
+   "name": "Hutan",
+   "en": "Forest",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FF2E7D32"
+    },
+    "style": "TONAL_SPOT",
+    "preset": "hutan"
+   }
+  },
+  {
+   "id": "senja",
+   "name": "Senja",
+   "en": "Dusk",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FFE0663D"
+    },
+    "style": "EXPRESSIVE",
+    "preset": "senja"
+   }
+  },
+  {
+   "id": "kopi",
+   "name": "Kopi",
+   "en": "Coffee",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FF6F4E37"
+    },
+    "style": "TONAL_SPOT",
+    "preset": "kopi"
+   }
+  },
+  {
+   "id": "melati",
+   "name": "Melati",
+   "en": "Jasmine",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FFF4EBD0"
+    },
+    "style": "CONTENT",
+    "preset": "melati"
+   }
+  },
+  {
+   "id": "batik-indigo",
+   "name": "Batik Indigo",
+   "en": "Indigo batik",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FF3F51B5"
+    },
+    "style": "VIBRANT",
+    "preset": "batik-indigo"
+   }
+  },
+  {
+   "id": "kunyit",
+   "name": "Kunyit",
+   "en": "Turmeric",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FFE3A018"
+    },
+    "style": "TONAL_SPOT",
+    "preset": "kunyit"
+   }
+  },
+  {
+   "id": "gunung",
+   "name": "Gunung",
+   "en": "Mountain",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FF5B7083"
+    },
+    "style": "NEUTRAL",
+    "preset": "gunung"
+   }
+  },
+  {
+   "id": "pasir",
+   "name": "Pasir",
+   "en": "Sand",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FFC2A878"
+    },
+    "style": "TONAL_SPOT",
+    "preset": "pasir"
+   }
+  },
+  {
+   "id": "hujan",
+   "name": "Hujan",
+   "en": "Rain",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FF5C8DAE"
+    },
+    "style": "NEUTRAL",
+    "preset": "hujan"
+   }
+  },
+  {
+   "id": "sakura",
+   "name": "Sakura",
+   "en": "Cherry blossom",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FFF2A7C3"
+    },
+    "style": "TONAL_SPOT",
+    "preset": "sakura"
+   }
+  },
+  {
+   "id": "anggrek",
+   "name": "Anggrek",
+   "en": "Orchid",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FF9C4DCC"
+    },
+    "style": "VIBRANT",
+    "preset": "anggrek"
+   }
+  },
+  {
+   "id": "arang",
+   "name": "Arang",
+   "en": "Charcoal",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FF36454F"
+    },
+    "style": "MONOCHROMATIC",
+    "preset": "arang"
+   }
+  },
+  {
+   "id": "pelangi",
+   "name": "Pelangi",
+   "en": "Rainbow",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FFD81B60"
+    },
+    "style": "RAINBOW",
+    "preset": "pelangi"
+   }
+  },
+  {
+   "id": "nusantara",
+   "name": "Nusantara",
+   "en": "Archipelago",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FF00897B"
+    },
+    "style": "CMF",
+    "preset": "nusantara"
+   }
+  },
+  {
+   "id": "yasvara",
+   "name": "Yasvara",
+   "en": "Yasvara",
+   "spec": {
+    "v": 1,
+    "source": {
+     "type": "preset",
+     "which": "home",
+     "index": 0
+    },
+    "seeds": {
+     "primary": "#FF3D6BE0"
+    },
+    "style": "TONAL_SPOT",
+    "preset": "yasvara"
+   }
+  }
+ ]
+}
