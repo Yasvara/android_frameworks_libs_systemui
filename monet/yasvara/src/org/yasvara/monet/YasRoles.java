@@ -106,16 +106,28 @@ final class YasRoles {
      * its colours per scheme and is not safe to share between threads.
      */
     static Groups groups(Tones tones) {
-        List<Pair<String, DynamicColor>> accent = DynamicColors.getAllAccentPalette();
-        List<Pair<String, DynamicColor>> neutral = DynamicColors.getAllNeutralPalette();
+        List<Pair<String, DynamicColor>> accent = toPairs(DynamicColors.getAllAccentPalette());
+        List<Pair<String, DynamicColor>> neutral = toPairs(DynamicColors.getAllNeutralPalette());
         List<Pair<String, DynamicColor>> dynamic = new ArrayList<>();
-        dynamic.addAll(DynamicColors.getAllDynamicColorsMapped());
-        dynamic.addAll(DynamicColors.getFixedColorsMapped());
-        dynamic.addAll(DynamicColors.getCustomColorsMapped());
+        appendPairs(dynamic, DynamicColors.getAllDynamicColorsMapped());
+        appendPairs(dynamic, DynamicColors.getCustomColorsMapped());
         if (tones.isNone()) return new Groups(accent, neutral, dynamic);
 
         Relinker relinker = new Relinker(toneOverrides(tones));
         return new Groups(accent, relinker.all(neutral), relinker.all(dynamic));
+    }
+
+    private static List<Pair<String, DynamicColor>> toPairs(Map<String, DynamicColor> map) {
+        List<Pair<String, DynamicColor>> out = new ArrayList<>(map.size());
+        appendPairs(out, map);
+        return out;
+    }
+
+    private static void appendPairs(
+            List<Pair<String, DynamicColor>> out, Map<String, DynamicColor> map) {
+        for (Map.Entry<String, DynamicColor> entry : map.entrySet()) {
+            out.add(new Pair<>(entry.getKey(), entry.getValue()));
+        }
     }
 
     private static Map<String, ToneOverride> toneOverrides(Tones tones) {
