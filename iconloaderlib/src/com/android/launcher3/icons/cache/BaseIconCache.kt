@@ -557,7 +557,7 @@ constructor(
                             data,
                             0,
                             data.size,
-                            Options().apply { inPreferredConfig = HARDWARE },
+                            Options().apply { inPreferredConfig = Bitmap.Config.ARGB_8888 },
                         )!!,
                         entry.bitmap.color,
                         iconFactory.use { it.defaultIconShape },

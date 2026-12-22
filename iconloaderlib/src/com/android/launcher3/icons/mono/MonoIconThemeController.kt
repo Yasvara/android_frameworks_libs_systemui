@@ -139,9 +139,7 @@ class MonoIconThemeController(
     private fun ByteBuffer.readMonoBitmap(width: Int, height: Int): Bitmap {
         val monoBitmap = Bitmap.createBitmap(width, height, ALPHA_8)
         monoBitmap.copyPixelsFromBuffer(this)
-
-        val hwMonoBitmap = monoBitmap.copy(HARDWARE, false /*isMutable*/)
-        return hwMonoBitmap?.also { monoBitmap.recycle() } ?: monoBitmap
+        return monoBitmap
     }
 
     override fun createThemedAdaptiveIcon(
